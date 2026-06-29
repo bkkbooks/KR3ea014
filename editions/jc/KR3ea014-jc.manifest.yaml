@@ -1,0 +1,1162 @@
+canonical_identifier: bkk:krp/KR3ea014/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ea014/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 素問吳注
+  identifiers:
+    krp: KR3ea014
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea014.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea014_000-jc.yaml, hash: 'sha256:a2a974d69620fd400091a914055e69c4d2ace027f53334df329f9d8145c0f8c6'}
+  - {seq: 1, filename: KR3ea014_001-jc.yaml, hash: 'sha256:ff3b9b1f67f184cc15d11e9198aafe9ef4074fd3291c1604ab23d257a5360ccd'}
+  - {seq: 2, filename: KR3ea014_002-jc.yaml, hash: 'sha256:1bb3508a3c42e9f8ac19554769996f8017c2ad2c1c034add4acc12ab43bada10'}
+  - {seq: 3, filename: KR3ea014_003-jc.yaml, hash: 'sha256:f5c17ce7970841d314a1df635cb5bd9ff5aa1c5c8c1f9f89adf94e20d8f2109a'}
+  - {seq: 4, filename: KR3ea014_004-jc.yaml, hash: 'sha256:9fb49867fe6b27be9274a15a51a2d8000ec37eec17f89f9b3894b49d4d65e325'}
+  - {seq: 5, filename: KR3ea014_005-jc.yaml, hash: 'sha256:a0c9081b9e4bfd49552d480dc36ad956aedccb9681b9eccd63f4b80cb7f43cf6'}
+  - {seq: 6, filename: KR3ea014_006-jc.yaml, hash: 'sha256:b8acd152b10454ec9fd72435d051cab94a065a7ee6b2bb5a49c5d0c7f88648fa'}
+  - {seq: 7, filename: KR3ea014_007-jc.yaml, hash: 'sha256:d2e6bc92863596f5f0d946a59d30050e3c61224ea2774a04a752616f72bf36d9'}
+  - {seq: 8, filename: KR3ea014_008-jc.yaml, hash: 'sha256:48167b2eb9686120cfff90689577a2a809940757b56b81b2b38dbf7cbf5f250e'}
+  - {seq: 9, filename: KR3ea014_009-jc.yaml, hash: 'sha256:116198ad790d919fe9105810e879d5d6c9b0afa4e6a4545be5733fb10e32ad96'}
+  - {seq: 10, filename: KR3ea014_010-jc.yaml, hash: 'sha256:acb60157e374296229efa920e31d3812fba9e4d5466f03fa596caedcd6376201'}
+  - {seq: 11, filename: KR3ea014_011-jc.yaml, hash: 'sha256:8944c44ca2e71618a903720430db380911c6fe18a0cc0961e93a6c0574ff4803'}
+  - {seq: 12, filename: KR3ea014_012-jc.yaml, hash: 'sha256:8408d1743de32616f4612071addc5e0b72a462a266437e7571c4e8a4b645cfbf'}
+  - {seq: 13, filename: KR3ea014_013-jc.yaml, hash: 'sha256:0f3b215d13e18a2e9ccd68708da2dc26e5990ca94a576df46d30a328c62b9975'}
+  - {seq: 14, filename: KR3ea014_014-jc.yaml, hash: 'sha256:b5a4ba446fee76564fa0556dc54b4f6a1bb2f414454645002d103fdade3d85cb'}
+  - {seq: 15, filename: KR3ea014_015-jc.yaml, hash: 'sha256:9c0c05c5c639d3bf396a7b03d65523579f2d2f8591ea08a472d5974ea5b87d0a'}
+  - {seq: 16, filename: KR3ea014_016-jc.yaml, hash: 'sha256:f92d9a22d58837b8e70f6f21a07aa995f187b8781a5fbbf386019f74b312a849'}
+  - {seq: 17, filename: KR3ea014_017-jc.yaml, hash: 'sha256:18a7579460a22133638dfe33c2bc12e546bd5fc4408c70fec9cbe588e2c9575f'}
+  - {seq: 18, filename: KR3ea014_018-jc.yaml, hash: 'sha256:515491798c8ab58b4a2c43996aa3c4be4e2e59bb3ae63f959d34aa699537b093'}
+  - {seq: 19, filename: KR3ea014_019-jc.yaml, hash: 'sha256:779a173a189dbea98d6d55b4571c9078febe4cad720fe31df6d350a4484115d9'}
+  - {seq: 20, filename: KR3ea014_020-jc.yaml, hash: 'sha256:07d4bb3b2a35e6313749b0b994a6de7fee4b71a73a771a509e2352133f1ee682'}
+  - {seq: 21, filename: KR3ea014_021-jc.yaml, hash: 'sha256:1f2a07a4e0a8f06a604a221e819a596c12b3ad3d80206d722e00fddf3827f601'}
+  - {seq: 22, filename: KR3ea014_022-jc.yaml, hash: 'sha256:9aed34c8c5ebb9acbc2a0e61d8144af96673e01ed4f707538856e8002de1aa1e'}
+  - {seq: 23, filename: KR3ea014_023-jc.yaml, hash: 'sha256:ea7e92791e2738d51d2adbebec8628af15edfb4e19cd78f8bd240a7d4af75d44'}
+  - {seq: 24, filename: KR3ea014_024-jc.yaml, hash: 'sha256:1436e02c212b6e3ce5027cfda6639aabdcad45e10b74a4c6f0d160e8ed5e1e46'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea014_000-jc.markers.yaml, hash: 'sha256:d831801aa66619dc30211cd399ea1319507a4b242646a84dd664feb9c8227443'}
+  - {seq: 1, role: markers, filename: assets/KR3ea014_001-jc.markers.yaml, hash: 'sha256:aa0370c27ba55feddff775f2e499c261de338e824f117a460e8f336249b05fe6'}
+  - {seq: 2, role: markers, filename: assets/KR3ea014_002-jc.markers.yaml, hash: 'sha256:e2b6b97077e4bedbd5d93344df01dadfbf643c5091b3ab6aef214f7373634f9f'}
+  - {seq: 3, role: markers, filename: assets/KR3ea014_003-jc.markers.yaml, hash: 'sha256:8d7b6f3399482286db1453d4dc77b5758174df0118ff386110b75b630e03496b'}
+  - {seq: 4, role: markers, filename: assets/KR3ea014_004-jc.markers.yaml, hash: 'sha256:e67ed50347953940d277c2e9f6c5f84819a2efcd83a157f815364660a2f6f04f'}
+  - {seq: 5, role: markers, filename: assets/KR3ea014_005-jc.markers.yaml, hash: 'sha256:c74c4e1e0d4215c9741c7d4c7273f7443b8039fb239dc7b5d6cb70378bd81e7d'}
+  - {seq: 6, role: markers, filename: assets/KR3ea014_006-jc.markers.yaml, hash: 'sha256:dfdbbbcfc6cf8290c66fe77ab1216da45cc35f006e9b868825b242fa325ba6ac'}
+  - {seq: 7, role: markers, filename: assets/KR3ea014_007-jc.markers.yaml, hash: 'sha256:3671e07c7b9449e1f4670a59e8c3c8891b95a88dd508083d27ff0658b6b751af'}
+  - {seq: 8, role: markers, filename: assets/KR3ea014_008-jc.markers.yaml, hash: 'sha256:1af6983840e767247e42232457de1e1c65dd7cda9fea3bfda9b43bc9c9753e34'}
+  - {seq: 9, role: markers, filename: assets/KR3ea014_009-jc.markers.yaml, hash: 'sha256:13f73ec4a78dfabf969caae1fb746c9bbb053169357812ffd51681afc17b7850'}
+  - {seq: 10, role: markers, filename: assets/KR3ea014_010-jc.markers.yaml, hash: 'sha256:e2afd417d0dd7bdfb00aec68f08bb0cf2eaa591ca7933a853acb1aa2efeed9ac'}
+  - {seq: 11, role: markers, filename: assets/KR3ea014_011-jc.markers.yaml, hash: 'sha256:504855ba3d0ef0f69f7685a1b90c16ecab8068a8198d6c8c27ee2d64d1008c56'}
+  - {seq: 12, role: markers, filename: assets/KR3ea014_012-jc.markers.yaml, hash: 'sha256:6fbeeb9fbbf8ea96068cefd3ad5cc493f9ef3767f2408140a77925224fc87f2a'}
+  - {seq: 13, role: markers, filename: assets/KR3ea014_013-jc.markers.yaml, hash: 'sha256:7544ec4d905ae22a46a179895f4270f166647612680ab2113316a049e2d76fac'}
+  - {seq: 14, role: markers, filename: assets/KR3ea014_014-jc.markers.yaml, hash: 'sha256:17f21395169ef2970d9e40401bb760d0cb25a8bccbbb0308737e234eef56ef4e'}
+  - {seq: 15, role: markers, filename: assets/KR3ea014_015-jc.markers.yaml, hash: 'sha256:e0f3f2a2595fb18e3e064d871939d3bdbbef7684e7ba0612c5e3ebf545a93f55'}
+  - {seq: 16, role: markers, filename: assets/KR3ea014_016-jc.markers.yaml, hash: 'sha256:b727c45c5fa5b0e38005f7a67ad348f12f963a2beb1a39dbf2307c4f4e589ab8'}
+  - {seq: 17, role: markers, filename: assets/KR3ea014_017-jc.markers.yaml, hash: 'sha256:0f6dbe56716015d0bb66b1bee74e612ab8a78dbb2e053e30fcdd32101da89feb'}
+  - {seq: 18, role: markers, filename: assets/KR3ea014_018-jc.markers.yaml, hash: 'sha256:661ae31c457a4b180c9f64c2345a034c581a801dff1d1c14a0f9396870d97115'}
+  - {seq: 19, role: markers, filename: assets/KR3ea014_019-jc.markers.yaml, hash: 'sha256:8d975ec54700d2109b413eeaed1cff509fb09fd63dfb4e4430abcfb68352f236'}
+  - {seq: 20, role: markers, filename: assets/KR3ea014_020-jc.markers.yaml, hash: 'sha256:bcaea3e69ca77eb9ce6d84845eccd565dd27c3834922530621cf5badfeff702a'}
+  - {seq: 21, role: markers, filename: assets/KR3ea014_021-jc.markers.yaml, hash: 'sha256:d3c02ee936777fb797f6a639f992b5dde29773c7a3addb7f64e87d7680a311dd'}
+  - {seq: 22, role: markers, filename: assets/KR3ea014_022-jc.markers.yaml, hash: 'sha256:5c269bc3da4f7e6700408c5a1a508231261ee1a00ca35a54c6710d7bfd0ffeb6'}
+  - {seq: 23, role: markers, filename: assets/KR3ea014_023-jc.markers.yaml, hash: 'sha256:a4271f65577fa0a80542e2e7279b9e647c334ac5138364d0a4e44067bee2e86b'}
+  - {seq: 24, role: markers, filename: assets/KR3ea014_024-jc.markers.yaml, hash: 'sha256:a0e40eb22c6955b9114a559a3a4664c9ccb92be88e12bb810e20b2a3731c10d3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea014_jc_000-d3.h1s1
+    span:
+    - front
+    - 0
+    - 624
+  label: 注黃帝內經素問序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ea014_jc_000-d3d2
+    span:
+    - front
+    - 8
+    - 624
+  label: 參黃生吳昆撰
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ea014_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 425
+  label: 刻內經素問吳注
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ea014_jc_000-d2d2
+    span:
+    - body
+    - 7
+    - 425
+  label: 寓歙楚黃張濤元裕甫序
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea014_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 10590
+  label: 黃帝內經素問第一卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea014_jc_001-d4d4
+    span:
+    - body
+    - 31
+    - 2597
+  label: 上古天真論一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea014_jc_001-d4d5
+    span:
+    - body
+    - 2597
+    - 4836
+  label: 四氣調神大論二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea014_jc_001-d4d6
+    span:
+    - body
+    - 4836
+    - 8497
+  label: 生氣通天論三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea014_jc_001-d4d7
+    span:
+    - body
+    - 8497
+    - 10590
+  label: 金匱真言論四
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea014_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 11607
+  label: 黃帝內經素問第二卷
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ea014_jc_002-d5d2
+    span:
+    - body
+    - 9
+    - 6713
+  label: 陰陽應象大論五
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea014_jc_002-d5d3
+    span:
+    - body
+    - 6713
+    - 8153
+  label: 陰陽離合論六
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea014_jc_002-d5d4
+    span:
+    - body
+    - 8153
+    - 11607
+  label: 陰陽別論七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea014_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 8904
+  label: 黃帝內經素問第三卷
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea014_jc_003-d6d2
+    span:
+    - body
+    - 9
+    - 1241
+  label: 靈蘭秘典論八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea014_jc_003-d6d3
+    span:
+    - body
+    - 1241
+    - 4945
+  label: 六節臟象論九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea014_jc_003-d6d4
+    span:
+    - body
+    - 4945
+    - 8125
+  label: 五臟生成論十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea014_jc_003-d6d5
+    span:
+    - body
+    - 8125
+    - 8904
+  label: 五臟別論十一
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 7367
+  label: 黃帝內經素問第四卷
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7d2
+    span:
+    - body
+    - 9
+    - 863
+  label: 異法方宜論十二
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7d3
+    span:
+    - body
+    - 863
+    - 2647
+  label: 移精變氣論十三
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7d4
+    span:
+    - body
+    - 2647
+    - 3795
+  label: 湯液醪醴論十四
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7d5
+    span:
+    - body
+    - 3795
+    - 4870
+  label: 玉版論要篇十五
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea014_jc_004-d7d6
+    span:
+    - body
+    - 4870
+    - 7367
+  label: 診要經終論十六
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ea014_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 9083
+  label: 黃帝內經素問第五卷
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ea014_jc_005-d8d2
+    span:
+    - body
+    - 9
+    - 4890
+  label: 脈要精微論十七
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ea014_jc_005-d8d3
+    span:
+    - body
+    - 4890
+    - 9083
+  label: 平人氣象論十八
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ea014_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 8897
+  label: 黃帝內經素問第六卷
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ea014_jc_006-d9d2
+    span:
+    - body
+    - 9
+    - 5596
+  label: 玉機真臟論十九
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ea014_jc_006-d9d3
+    span:
+    - body
+    - 5596
+    - 8897
+  label: 決死生論二十
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea014_jc_007-d10.h1s1
+    span:
+    - body
+    - 0
+    - 8064
+  label: 黃帝內經素問第七卷
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ea014_jc_007-d10d2
+    span:
+    - body
+    - 9
+    - 2028
+  label: 經脈別論二十一
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea014_jc_007-d10d3
+    span:
+    - body
+    - 2028
+    - 5457
+  label: 臟氣法時論二十二
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea014_jc_007-d10d4
+    span:
+    - body
+    - 5457
+    - 7098
+  label: 宣明五氣篇二十三
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea014_jc_007-d10d5
+    span:
+    - body
+    - 7098
+    - 8064
+  label: 血氣形志篇二十四
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11.h1s1
+    span:
+    - body
+    - 0
+    - 10201
+  label: 黃帝內經素問第八卷
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d2
+    span:
+    - body
+    - 9
+    - 2206
+  label: 寶命全形論二十五
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d3
+    span:
+    - body
+    - 2206
+    - 4242
+  label: 八正神明論二十六
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d4
+    span:
+    - body
+    - 4242
+    - 6281
+  label: 離合真邪論二十七
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d5
+    span:
+    - body
+    - 6281
+    - 8915
+  label: 通評虛實論二十八
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d6
+    span:
+    - body
+    - 8915
+    - 9782
+  label: 太陰陽明論二十九
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea014_jc_008-d11d7
+    span:
+    - body
+    - 9782
+    - 10201
+  label: 陽明脈解三十
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea014_jc_009-d12.h1s1
+    span:
+    - body
+    - 0
+    - 6262
+  label: 黃帝內經素問第九卷
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ea014_jc_009-d12d2
+    span:
+    - body
+    - 9
+    - 1365
+  label: 熱論三十一
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea014_jc_009-d12d3
+    span:
+    - body
+    - 1365
+    - 3803
+  label: 刺熱論三十二
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea014_jc_009-d12d4
+    span:
+    - body
+    - 3803
+    - 5132
+  label: 評熱病論三十三
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ea014_jc_009-d12d5
+    span:
+    - body
+    - 5132
+    - 6262
+  label: 逆調論三十四
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea014_jc_010-d13.h1s1
+    span:
+    - body
+    - 0
+    - 7004
+  label: 黃帝內經素問第十卷
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ea014_jc_010-d13d2
+    span:
+    - body
+    - 9
+    - 2723
+  label: 瘧論三十五
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea014_jc_010-d13d3
+    span:
+    - body
+    - 2723
+    - 4781
+  label: 刺瘧篇三十六
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea014_jc_010-d13d4
+    span:
+    - body
+    - 4781
+    - 5916
+  label: 氣厥論三十七
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ea014_jc_010-d13d5
+    span:
+    - body
+    - 5916
+    - 7004
+  label: 咳論三十八
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ea014_jc_011-d14.h1s1
+    span:
+    - body
+    - 0
+    - 5835
+  label: 黃帝內經素問第十一卷
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3ea014_jc_011-d14d2
+    span:
+    - body
+    - 10
+    - 1742
+  label: 卒痛論三十九
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ea014_jc_011-d14d3
+    span:
+    - body
+    - 1742
+    - 3652
+  label: 腹中論四十
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3ea014_jc_011-d14d4
+    span:
+    - body
+    - 3652
+    - 5835
+  label: 刺腰痛論四十一
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea014_jc_012-d15.h1s1
+    span:
+    - body
+    - 0
+    - 7585
+  label: 黃帝內經素問第十二卷
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3ea014_jc_012-d15d2
+    span:
+    - body
+    - 10
+    - 1915
+  label: 風論四十二
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea014_jc_012-d15d3
+    span:
+    - body
+    - 1915
+    - 3796
+  label: 痹論四十三
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea014_jc_012-d15d4
+    span:
+    - body
+    - 3796
+    - 5325
+  label: 痿論四十四
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3ea014_jc_012-d15d5
+    span:
+    - body
+    - 5325
+    - 7585
+  label: 厥論四十五
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea014_jc_013-d16.h1s1
+    span:
+    - body
+    - 0
+    - 7624
+  label: 黃帝內經素問第十三卷
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3ea014_jc_013-d16d2
+    span:
+    - body
+    - 10
+    - 1368
+  label: 病能論四十六
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea014_jc_013-d16d3
+    span:
+    - body
+    - 1368
+    - 3081
+  label: 奇病論四十七
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea014_jc_013-d16d4
+    span:
+    - body
+    - 3081
+    - 5683
+  label: 大奇論四十八
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3ea014_jc_013-d16d5
+    span:
+    - body
+    - 5683
+    - 7624
+  label: 脈解篇四十九
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17.h1s1
+    span:
+    - body
+    - 0
+    - 6105
+  label: 黃帝內經素問第十四卷
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d2
+    span:
+    - body
+    - 10
+    - 535
+  label: 刺要論五十
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d3
+    span:
+    - body
+    - 535
+    - 784
+  label: 刺齊論五十一
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d4
+    span:
+    - body
+    - 784
+    - 2530
+  label: 刺禁論五十二
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d5
+    span:
+    - body
+    - 2530
+    - 3082
+  label: 虛實要論五十三
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d6
+    span:
+    - body
+    - 3082
+    - 4872
+  label: 針解篇五十四
+  type: section
+  level: 2
+- ref:
+    seq: 14
+    marker_id: KR3ea014_jc_014-d17d7
+    span:
+    - body
+    - 4872
+    - 6105
+  label: 長刺節論五十五
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea014_jc_015-d18.h1s1
+    span:
+    - body
+    - 0
+    - 6173
+  label: 黃帝內經素問第十五卷
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3ea014_jc_015-d18d2
+    span:
+    - body
+    - 10
+    - 1177
+  label: 皮部論五十六
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea014_jc_015-d18d3
+    span:
+    - body
+    - 1177
+    - 1412
+  label: 經絡色診論五十七
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea014_jc_015-d18d4
+    span:
+    - body
+    - 1412
+    - 3804
+  label: 氣穴論五十八
+  type: section
+  level: 2
+- ref:
+    seq: 15
+    marker_id: KR3ea014_jc_015-d18d5
+    span:
+    - body
+    - 3804
+    - 6173
+  label: 氣府論五十九
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ea014_jc_016-d19.h1s1
+    span:
+    - body
+    - 0
+    - 3819
+  label: 黃帝內經素問第十六卷
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3ea014_jc_016-d19d2
+    span:
+    - body
+    - 10
+    - 2323
+  label: 骨空論六十
+  type: section
+  level: 2
+- ref:
+    seq: 16
+    marker_id: KR3ea014_jc_016-d19d3
+    span:
+    - body
+    - 2323
+    - 3819
+  label: 水熱穴論六十一
+  type: section
+  level: 2
+- ref:
+    seq: 17
+    marker_id: KR3ea014_jc_017-d20.h1s1
+    span:
+    - body
+    - 0
+    - 4010
+  label: 黃帝內經素問第十七卷
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3ea014_jc_017-d20d2
+    span:
+    - body
+    - 10
+    - 4010
+  label: 調經論六十二
+  type: section
+  level: 2
+- ref:
+    seq: 18
+    marker_id: KR3ea014_jc_018-d21.h1s1
+    span:
+    - body
+    - 0
+    - 6231
+  label: 黃帝內經素問第十八卷
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3ea014_jc_018-d21d2
+    span:
+    - body
+    - 10
+    - 3105
+  label: 繆刺論六十三
+  type: section
+  level: 2
+- ref:
+    seq: 18
+    marker_id: KR3ea014_jc_018-d21d3
+    span:
+    - body
+    - 3105
+    - 4668
+  label: 四時刺逆從論六十四
+  type: section
+  level: 2
+- ref:
+    seq: 18
+    marker_id: KR3ea014_jc_018-d21d4
+    span:
+    - body
+    - 4668
+    - 6231
+  label: 標本病傳論六十五
+  type: section
+  level: 2
+- ref:
+    seq: 19
+    marker_id: KR3ea014_jc_019-d22.h1s1
+    span:
+    - body
+    - 0
+    - 10197
+  label: 黃帝內經素問第十九卷
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3ea014_jc_019-d22d2
+    span:
+    - body
+    - 10
+    - 2575
+  label: 天元紀大論六十六
+  type: section
+  level: 2
+- ref:
+    seq: 19
+    marker_id: KR3ea014_jc_019-d22d3
+    span:
+    - body
+    - 2575
+    - 5718
+  label: 五運行大論六十七
+  type: section
+  level: 2
+- ref:
+    seq: 19
+    marker_id: KR3ea014_jc_019-d22d4
+    span:
+    - body
+    - 5718
+    - 10197
+  label: 六微旨大論六十八
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ea014_jc_020-d23.h1s1
+    span:
+    - body
+    - 0
+    - 14247
+  label: 黃帝內經素問第二十卷
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3ea014_jc_020-d23d2
+    span:
+    - body
+    - 10
+    - 5557
+  label: 氣交變大論六十九
+  type: section
+  level: 2
+- ref:
+    seq: 20
+    marker_id: KR3ea014_jc_020-d23d3
+    span:
+    - body
+    - 5557
+    - 14247
+  label: 五常政大論七十
+  type: section
+  level: 2
+- ref:
+    seq: 21
+    marker_id: KR3ea014_jc_021-d24.h1s1
+    span:
+    - body
+    - 0
+    - 19375
+  label: 黃帝內經素問第二十一卷
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR3ea014_jc_021-d24d2
+    span:
+    - body
+    - 11
+    - 19299
+  label: 六元正紀大論七十一
+  type: section
+  level: 2
+- ref:
+    seq: 21
+    marker_id: KR3ea014_jc_021-d24d3
+    span:
+    - body
+    - 19299
+    - 19306
+  label: 刺法論七十二亡
+  type: section
+  level: 2
+- ref:
+    seq: 21
+    marker_id: KR3ea014_jc_021-d24d4
+    span:
+    - body
+    - 19306
+    - 19375
+  label: 本病論七十三亡
+  type: section
+  level: 2
+- ref:
+    seq: 22
+    marker_id: KR3ea014_jc_022-d25.h1s1
+    span:
+    - body
+    - 0
+    - 22170
+  label: 黃帝內經素問第二十二卷
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR3ea014_jc_022-d25d2
+    span:
+    - body
+    - 11
+    - 22170
+  label: 至真要大論七十四
+  type: section
+  level: 2
+- ref:
+    seq: 23
+    marker_id: KR3ea014_jc_023-d26.h1s1
+    span:
+    - body
+    - 0
+    - 5666
+  label: 黃帝內經素問第二十三卷
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR3ea014_jc_023-d26d2
+    span:
+    - body
+    - 11
+    - 1152
+  label: 著至教論七十五
+  type: section
+  level: 2
+- ref:
+    seq: 23
+    marker_id: KR3ea014_jc_023-d26d3
+    span:
+    - body
+    - 1152
+    - 2907
+  label: 示從容論七十六
+  type: section
+  level: 2
+- ref:
+    seq: 23
+    marker_id: KR3ea014_jc_023-d26d4
+    span:
+    - body
+    - 2907
+    - 4837
+  label: 疏五過論七十七
+  type: section
+  level: 2
+- ref:
+    seq: 23
+    marker_id: KR3ea014_jc_023-d26d5
+    span:
+    - body
+    - 4837
+    - 5666
+  label: 徵四失論七十八
+  type: section
+  level: 2
+- ref:
+    seq: 24
+    marker_id: KR3ea014_jc_024-d27.h1s1
+    span:
+    - body
+    - 0
+    - 5892
+  label: 黃帝內經素問第二十四卷
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR3ea014_jc_024-d27d2
+    span:
+    - body
+    - 11
+    - 2880
+  label: 陰陽類論七十九
+  type: section
+  level: 2
+- ref:
+    seq: 24
+    marker_id: KR3ea014_jc_024-d27d3
+    span:
+    - body
+    - 2880
+    - 4738
+  label: 方盛衰論八十
+  type: section
+  level: 2
+- ref:
+    seq: 24
+    marker_id: KR3ea014_jc_024-d27d4
+    span:
+    - body
+    - 4738
+    - 5892
+  label: 解精微論八十一
+  type: section
+  level: 2
+hash: sha256:c06521ea356f9827aa4b258703c4e398a9428f37a90d67994e9381c9a8c7928f
