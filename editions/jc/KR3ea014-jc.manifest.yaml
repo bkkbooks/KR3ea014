@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ea014_000-jc.yaml, hash: 'sha256:a2a974d69620fd400091a914055e69c4d2ace027f53334df329f9d8145c0f8c6'}
+  - {seq: 0, filename: KR3ea014_000-jc.yaml, hash: 'sha256:ca04a229922b50f1e4a410136e0f03da5f3453720007bb448d4546f2635ee2e1'}
   - {seq: 1, filename: KR3ea014_001-jc.yaml, hash: 'sha256:ff3b9b1f67f184cc15d11e9198aafe9ef4074fd3291c1604ab23d257a5360ccd'}
   - {seq: 2, filename: KR3ea014_002-jc.yaml, hash: 'sha256:1bb3508a3c42e9f8ac19554769996f8017c2ad2c1c034add4acc12ab43bada10'}
   - {seq: 3, filename: KR3ea014_003-jc.yaml, hash: 'sha256:f5c17ce7970841d314a1df635cb5bd9ff5aa1c5c8c1f9f89adf94e20d8f2109a'}
@@ -43,7 +43,7 @@ assets:
   - {seq: 23, filename: KR3ea014_023-jc.yaml, hash: 'sha256:ea7e92791e2738d51d2adbebec8628af15edfb4e19cd78f8bd240a7d4af75d44'}
   - {seq: 24, filename: KR3ea014_024-jc.yaml, hash: 'sha256:1436e02c212b6e3ce5027cfda6639aabdcad45e10b74a4c6f0d160e8ed5e1e46'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea014_000-jc.markers.yaml, hash: 'sha256:d831801aa66619dc30211cd399ea1319507a4b242646a84dd664feb9c8227443'}
+  - {seq: 0, role: markers, filename: assets/KR3ea014_000-jc.markers.yaml, hash: 'sha256:1e7edd538d57b9094f0446665b7aef998f42b50326130757d1c915de19b5a93c'}
   - {seq: 1, role: markers, filename: assets/KR3ea014_001-jc.markers.yaml, hash: 'sha256:aa0370c27ba55feddff775f2e499c261de338e824f117a460e8f336249b05fe6'}
   - {seq: 2, role: markers, filename: assets/KR3ea014_002-jc.markers.yaml, hash: 'sha256:e2b6b97077e4bedbd5d93344df01dadfbf643c5091b3ab6aef214f7373634f9f'}
   - {seq: 3, role: markers, filename: assets/KR3ea014_003-jc.markers.yaml, hash: 'sha256:8d7b6f3399482286db1453d4dc77b5758174df0118ff386110b75b630e03496b'}
@@ -73,7 +73,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea014_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 0
     - 624
   label: 注黃帝內經素問序
@@ -83,7 +83,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea014_jc_000-d3d2
     span:
-    - front
+    - body
     - 8
     - 624
   label: 參黃生吳昆撰
@@ -94,8 +94,8 @@ table_of_contents:
     marker_id: KR3ea014_jc_000-d2.h1s1
     span:
     - body
-    - 0
-    - 425
+    - 624
+    - 1049
   label: 刻內經素問吳注
   type: section
   level: 1
@@ -104,8 +104,8 @@ table_of_contents:
     marker_id: KR3ea014_jc_000-d2d2
     span:
     - body
-    - 7
-    - 425
+    - 631
+    - 1049
   label: 寓歙楚黃張濤元裕甫序
   type: section
   level: 2
@@ -1159,4 +1159,4 @@ table_of_contents:
   label: 解精微論八十一
   type: section
   level: 2
-hash: sha256:c06521ea356f9827aa4b258703c4e398a9428f37a90d67994e9381c9a8c7928f
+hash: sha256:eb4a33edbf70c640ff61f20496a48a5e3785b701ab46013d1670c8779fb77ddb
